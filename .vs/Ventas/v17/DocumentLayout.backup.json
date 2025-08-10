@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A34C33-09D3-4798-A10E-2467F6D38E6E}|Ventas.Shared\\Ventas.Shared.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.shared\\entities\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A34C33-09D3-4798-A10E-2467F6D38E6E}|Ventas.Shared\\Ventas.Shared.csproj|solutionrelative:ventas.shared\\entities\\productcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A34C33-09D3-4798-A10E-2467F6D38E6E}|Ventas.Shared\\Ventas.Shared.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.shared\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A34C33-09D3-4798-A10E-2467F6D38E6E}|Ventas.Shared\\Ventas.Shared.csproj|solutionrelative:ventas.shared\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3A34C33-09D3-4798-A10E-2467F6D38E6E}|Ventas.Shared\\Ventas.Shared.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.shared\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3A34C33-09D3-4798-A10E-2467F6D38E6E}|Ventas.Shared\\Ventas.Shared.csproj|solutionrelative:ventas.shared\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\migrations\\20241124213550_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\migrations\\20241124213550_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\data\\seeddb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\data\\seeddb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\controllers\\productcategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\controllers\\productcategorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\ventas.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\ventas.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\migrations\\20241124222920_relacional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\migrations\\20241124222920_relacional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\migrations\\20241124231353_addproductandcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\migrations\\20241124231353_addproductandcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|c:\\users\\hp\\desktop\\trimestre4\\mateo\\ventas\\ventas.api\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604227A9-3531-42CA-ACF4-61561C102DF6}|Ventas.API\\Ventas.API.csproj|solutionrelative:ventas.api\\migrations\\datacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.Shared\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Ventas.Shared\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.Shared\\Entities\\Category.cs",
+              "RelativeToolTip": "Ventas.Shared\\Entities\\Category.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T21:09:46.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Ventas.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T21:37:12.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Data\\DataContext.cs",
+              "RelativeToolTip": "Ventas.API\\Data\\DataContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T21:14:21.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SeedDb.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Data\\SeedDb.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Data\\SeedDb.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Data\\SeedDb.cs",
+              "RelativeToolTip": "Ventas.API\\Data\\SeedDb.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T21:45:26.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20241124213550_InitialDb.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Migrations\\20241124213550_InitialDb.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Migrations\\20241124213550_InitialDb.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Migrations\\20241124213550_InitialDb.cs",
+              "RelativeToolTip": "Ventas.API\\Migrations\\20241124213550_InitialDb.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T21:35:50.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.Shared\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Ventas.Shared\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.Shared\\Entities\\Product.cs",
+              "RelativeToolTip": "Ventas.Shared\\Entities\\Product.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T02:46:44.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductCategory.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.Shared\\Entities\\ProductCategory.cs",
+              "RelativeDocumentMoniker": "Ventas.Shared\\Entities\\ProductCategory.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.Shared\\Entities\\ProductCategory.cs",
+              "RelativeToolTip": "Ventas.Shared\\Entities\\ProductCategory.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwBEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T21:56:57.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Program.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Program.cs",
+              "RelativeToolTip": "Ventas.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T21:28:23.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Ventas.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAD4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T04:20:27.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductCategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Controllers\\ProductCategoryController.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Controllers\\ProductCategoryController.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Controllers\\ProductCategoryController.cs",
+              "RelativeToolTip": "Ventas.API\\Controllers\\ProductCategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T23:15:19.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Ventas.API.csproj",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Ventas.API.csproj",
+              "RelativeDocumentMoniker": "Ventas.API\\Ventas.API.csproj",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Ventas.API.csproj",
+              "RelativeToolTip": "Ventas.API\\Ventas.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-28T02:46:13.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Ventas.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\appsettings.json",
+              "RelativeToolTip": "Ventas.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-11-24T21:21:25.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20241124222920_Relacional.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Migrations\\20241124222920_Relacional.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Migrations\\20241124222920_Relacional.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Migrations\\20241124222920_Relacional.cs",
+              "RelativeToolTip": "Ventas.API\\Migrations\\20241124222920_Relacional.cs",
+              "ViewState": "AgIAAAgAAADABAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:29:20.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20241124231353_AddProductAndCategory.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Migrations\\20241124231353_AddProductAndCategory.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Migrations\\20241124231353_AddProductAndCategory.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Migrations\\20241124231353_AddProductAndCategory.cs",
+              "RelativeToolTip": "Ventas.API\\Migrations\\20241124231353_AddProductAndCategory.cs",
+              "ViewState": "AgIAAAAAAAAAMzMzMzP7vwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T23:13:54.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DataContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Ventas.API\\Migrations\\DataContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\Trimestre4\\mateo\\Ventas\\Ventas.API\\Migrations\\DataContextModelSnapshot.cs",
+              "RelativeToolTip": "Ventas.API\\Migrations\\DataContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T21:36:06.069Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

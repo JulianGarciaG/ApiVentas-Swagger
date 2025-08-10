@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Ventas.API",
+    "\\Ventas.API\\Controllers",
+    "\\Ventas.API\\Migrations",
+    "\\Ventas.Shared",
+    "\\Ventas.Shared\\Entities"
+  ],
+  "PreviewInSolutionExplorer": false
+}
